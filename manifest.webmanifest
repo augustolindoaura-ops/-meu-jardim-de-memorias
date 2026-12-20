@@ -1,0 +1,11 @@
+{
+  "name": "Meu Jardim de Memórias",
+  "short_name": "Meu Jardim",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f1fb",
+  "theme_color": "#8061a5",
+  "description": "Um cantinho para guardar suas fotos e lembranças especiais.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

@@ -1,0 +1,28 @@
+MEU JARDIM DE MEMÓRIAS - SITE
+
+O QUE TEM AQUI
+- index.html: o site
+- manifest.webmanifest e sw.js: permitem instalar como atalho/app e guardar os arquivos básicos para abrir offline depois da primeira visita.
+- icon.svg: ícone do app
+
+PUBLICAR PELO CELULAR (GitHub Pages)
+1. Extraia este ZIP no celular.
+2. Abra seu repositório no GitHub.
+3. Toque em Add file > Upload files.
+4. Envie os QUATRO arquivos que estão nesta pasta: index.html, manifest.webmanifest, sw.js e icon.svg. (Pode enviar também este LEIA-PRIMEIRO.txt.)
+5. Toque em Commit changes.
+6. No repositório, abra Settings > Pages.
+7. Em Build and deployment, escolha Deploy from a branch.
+8. Em Branch, escolha main e /(root), depois Save.
+9. Aguarde alguns minutos e abra o endereço mostrado na seção Pages.
+
+FAZER ATALHO NO ANDROID
+1. Abra o endereço publicado no Google Chrome.
+2. Toque nos três pontinhos ⋮.
+3. Escolha Instalar app ou Adicionar à tela inicial.
+4. Confirme. O ícone Meu Jardim aparecerá na tela do celular.
+
+IMPORTANTE SOBRE SUAS LEMBRANÇAS
+Os livros e fotos ficam guardados no armazenamento do navegador daquele aparelho. Não apague os dados do site/navegador nem desinstale/limpe o Chrome sem antes fazer uma cópia. Use o botão “Fazer cópia de segurança” dentro do site e guarde o arquivo JSON no Google Drive ou em outro lugar seguro. Para recuperar, abra o site e use “Restaurar cópia”.
+
+O GitHub guarda os arquivos do PROJETO do site. A cópia de segurança guarda os LIVROS E FOTOS que você adicionar. São duas coisas diferentes.
